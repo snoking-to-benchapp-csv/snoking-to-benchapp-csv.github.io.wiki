@@ -9,9 +9,9 @@ Tired of manually entering your SKAHL games manually into BenchApp or Team Cowbo
 
 # Usage Instructions
 
-[BenchApp Instructions](https://www.notion.so/BenchApp-Instructions-cda25153fc7d4ac689fe954978fade2a?pvs=21)
+[BenchApp Instructions](https://github.com/snoking-to-benchapp-csv/snoking-to-benchapp-csv.github.io/wiki/BenchApp-Instructions)
 
-[Team Cowboy Instructions](https://www.notion.so/Team-Cowboy-Instructions-9325484900074b808b6b279d18398805?pvs=21)
+[TeamCowboy Instructions](https://github.com/snoking-to-benchapp-csv/snoking-to-benchapp-csv.github.io/wiki/TeamCowboy-Instructions)
 
 # Requests? Feedback? Pull Requests?
 
