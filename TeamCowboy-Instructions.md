@@ -14,5 +14,8 @@
 5) Select `Choose file` and select the previously downloaded `schedule.csv`. Also, change `Field delimiter` to `Comma`
 <img width="1304" alt="image" src="https://github.com/snoking-to-benchapp-csv/snoking-to-benchapp-csv.github.io/assets/632557/824e1a6e-bf68-413b-a332-97988d2d7573">
 
-6) Click `Upload & Review`, then follow Team Cowboy's instructions to finalize importing your events.
+6) Click `Upload & Review`, then follow Team Cowboy's instructions to finalize importing your events. They won't be imported until you hit `Add Events to Schedule`
+
+<img width="1304" alt="image" src="https://github.com/snoking-to-benchapp-csv/snoking-to-benchapp-csv.github.io/assets/632557/83b92a52-6fdc-4ef2-a461-1cad29da2a20">
+
 
